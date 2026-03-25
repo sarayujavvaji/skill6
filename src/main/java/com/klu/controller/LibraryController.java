@@ -14,8 +14,7 @@ public class LibraryController {
         return "Welcome to Online Library Systeis m";
     }
 
-    @GetMapping("/count")
-    public int countBooks() {
+    @GetMapping("/count")       public int countBooks() {
         return 100;
     }
 
